@@ -1,0 +1,58 @@
+[2026-04-04 23:50:17]
+[Unsupported] Windows(R), Client-ESU-Year4 add-on for Education,EducationN,Enterprise,EnterpriseN,Professional,ProfessionalEducation,ProfessionalEducationN,ProfessionalN,ProfessionalWorkstation,ProfessionalWorkstationN,ServerRdsh,Core,CoreN,CoreCountrySpecific,CoreSingleLanguage,IoTEnterprise,PPIPro(0427ae42-b454-442d-b69a-d938b6a3bcdc) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), Client-ESU-Year5 add-on for Education,EducationN,Enterprise,EnterpriseN,Professional,ProfessionalEducation,ProfessionalEducationN,ProfessionalN,ProfessionalWorkstation,ProfessionalWorkstationN,ServerRdsh,Core,CoreN,CoreCountrySpecific,CoreSingleLanguage,IoTEnterprise,PPIPro(0c2ce8ac-7989-4e40-b934-068d8d71dd72) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), Client-IoT-ESU-Year6 add-on for IoTEnterprise(1d9c9529-17be-48f7-bba5-a16ed636cfcb) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), Client-ESU-Year2 add-on for Education,EducationN,Enterprise,EnterpriseN,Professional,ProfessionalEducation,ProfessionalEducationN,ProfessionalN,ProfessionalWorkstation,ProfessionalWorkstationN,ServerRdsh,Core,CoreN,CoreCountrySpecific,CoreSingleLanguage,IoTEnterprise,PPIPro(2bd41139-19ec-49e9-8271-db6f9fe0052d) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), ProfessionalEducation edition(3f1afc82-f8ac-4f6c-8005-1d233e606eee) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), Client-ESU-Year6 add-on for Education,EducationN,Enterprise,EnterpriseN,Professional,ProfessionalEducation,ProfessionalEducationN,ProfessionalN,ProfessionalWorkstation,ProfessionalWorkstationN,ServerRdsh,Core,CoreN,CoreCountrySpecific,CoreSingleLanguage,IoTEnterprise,PPIPro(5f1b1317-625e-4b1c-8d22-4bd93e3ae14e) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), Client-ESU-Year1 add-on for Education,EducationN,Enterprise,EnterpriseN,Professional,ProfessionalEducation,ProfessionalEducationN,ProfessionalN,ProfessionalWorkstation,ProfessionalWorkstationN,ServerRdsh,Core,CoreN,CoreCountrySpecific,CoreSingleLanguage,IoTEnterprise,PPIPro(75863c7d-946f-4ff2-a07c-5551dedd1e15) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), ProfessionalWorkstation edition(82bbc092-bc50-4e16-8e18-b74fc486aec3) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), Client-IoT-ESU-Year3 add-on for IoTEnterprise(84b9b0fc-b69d-42a6-a21d-9e0ce4125f7e) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), Client-IoT-ESU-Year4 add-on for IoTEnterprise(909aa75d-43ee-413c-9030-c62e43287cf8) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), Client-ESU-Year3 add-on for Education,EducationN,Enterprise,EnterpriseN,Professional,ProfessionalEducation,ProfessionalEducationN,ProfessionalN,ProfessionalWorkstation,ProfessionalWorkstationN,ServerRdsh,Core,CoreN,CoreCountrySpecific,CoreSingleLanguage,IoTEnterprise,PPIPro(a6da5617-cb89-4acb-beb5-ccdbb871c922) System: 10 Pro
+[2026-04-04 23:50:18]
+[Unsupported] Windows(R), Client-IoT-ESU-Year5 add-on for IoTEnterprise(a9fa3c71-7f63-4ea0-94be-1de2eab0a4d1) System: 10 Pro
+[2026-04-04 23:50:19]
+[Unsupported] Windows(R), ServerRdsh edition(e4db50ea-bda1-4566-b047-0ca50abc6f07) System: 10 Pro
+[2026-04-04 23:50:20]
+[Unsupported] Windows(R), Client-IoT-ESU-Year2 add-on for IoTEnterprise(e5fbdd17-c03d-4bed-9567-c60dee82f47e) System: 10 Pro
+[2026-04-04 23:50:20]
+[Unsupported] Windows(R), ServerRdsh edition(ec868e65-fadf-4759-b23e-93fe37f2cc29) System: 10 Pro
+[2026-04-04 23:50:20]
+[Unsupported] Windows(R), Client-IoT-ESU-Year1 add-on for IoTEnterprise(ed6568de-daeb-4b01-9c4a-5f89018125d8) System: 10 Pro
+[2026-04-04 23:50:24]
+Microsoft (R) Windows Script Host Version 5.812
+版权所有(C) Microsoft Corporation。保留所有权利。
+
+---Processing--------------------------
+---------------------------------------
+Installed product key detected - attempting to activate the following product:
+SKU ID: 70d9ceb6-6dfa-4da4-b413-18c1c3c76e2e
+LICENSE NAME: Office 16, Office16ProPlusR_Grace edition
+LICENSE DESCRIPTION: Office 16, RETAIL(Grace) channel
+Last 5 characters of installed product key: BTDRB
+ERROR CODE: 0xC004F017
+ERROR DESCRIPTION: The Software Licensing Service reported that the license is not installed.
+---------------------------------------
+Installed product key detected - attempting to activate the following product:
+SKU ID: d450596f-894d-49e0-966a-fd39ed4c4c64
+LICENSE NAME: Office 16, Office16ProPlusVL_KMS_Client edition
+LICENSE DESCRIPTION: Office 16, VOLUME_KMSCLIENT channel
+Last 5 characters of installed product key: WFG99
+ERROR CODE: 0x800700E1
+ERROR DESCRIPTION: Run the following: cscript ospp.vbs /ddescr:0x800700E1
+---------------------------------------
+---------------------------------------
+---Exiting-----------------------------
+
+
